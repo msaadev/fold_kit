@@ -438,21 +438,27 @@ class _FoldScaffoldState extends State<FoldScaffold> {
         textDirection: inStrip ? TextDirection.ltr : null,
         children: [
           Expanded(
-            child: SafeArea(
-              right: false,
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.stretch,
-                children: [
-                  if (title != null)
-                    Padding(
-                      padding: const EdgeInsets.fromLTRB(16, 12, 16, 8),
-                      child: DefaultTextStyle(
-                        style: textTheme.titleLarge!,
-                        child: title,
+            // The bar column below consumes the right inset; drop it so the
+            // page's own SafeArea doesn't add it a second time.
+            child: MediaQuery.removePadding(
+              context: context,
+              removeRight: true,
+              child: SafeArea(
+                right: false,
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    if (title != null)
+                      Padding(
+                        padding: const EdgeInsets.fromLTRB(16, 12, 16, 8),
+                        child: DefaultTextStyle(
+                          style: textTheme.titleLarge!,
+                          child: title,
+                        ),
                       ),
-                    ),
-                  Expanded(child: body),
-                ],
+                    Expanded(child: body),
+                  ],
+                ),
               ),
             ),
           ),
