@@ -1,6 +1,10 @@
 import 'dart:ui' show ImageFilter;
 
+// Stays on flutter/material (not material_ui) so widgets share types with apps
+// built on Flutter's MaterialApp; switch when Flutter itself moves.
+// ignore: deprecated_member_use
 import 'package:flutter/cupertino.dart' show CupertinoTabBar;
+// ignore: deprecated_member_use
 import 'package:flutter/material.dart';
 
 import 'fold_kit_scope.dart';

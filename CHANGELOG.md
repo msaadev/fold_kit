@@ -1,3 +1,8 @@
+## 1.1.2
+
+* `FoldScaffold`: the page no longer gets the iPhone Duo status strip inset twice when the vertical bar is shown (empty band next to the bar on the outer display).
+* Analysis stays clean on Flutter 3.50: the deprecated `package:flutter/material.dart` import is kept on purpose (so widgets share types with apps built on Flutter's `MaterialApp`) and marked as such. No API changes.
+
 ## 1.1.1
 
 * Package description and topics now name iPhone Duo, foldables, dual screens and the hinge, so

@@ -1,6 +1,6 @@
 name: fold_kit
 description: "iPhone Duo and foldable support for Flutter: fold position, posture, hinge angle, two-pane layouts and Duo-style vertical bars on iOS and Android foldables."
-version: 1.1.1
+version: 1.1.2
 homepage: https://monsware.com/foldkit/
 repository: https://github.com/msaadev/fold_kit
 issue_tracker: https://github.com/msaadev/fold_kit/issues
